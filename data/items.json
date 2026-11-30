@@ -1,5 +1,744 @@
 [
  {
+  "id": "a181dd1f21cf",
+  "title": "Wharton Undergrads Develop Financial Literacy Resources for High Schools",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGlSNDBFUEFoNEMzSlBwS1p3QlMyQl8zOVFRN19fbDJOdlAzVld4X0Vmb1VPZERyTjI4b1FtNW1Uc2V1M2wtY2V3UVhpM2NPT0dnWUVULVVIdDN0V19nT1RLNnVONnotVENvTWw0dE43TU1QbWZ6YU9JUVJtRllKakI4T3ZIdHZBTlhIOTR2RjJVTENydmVtZGFRbVUtanRaVVlTRlI4ekVpYktfVGc?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "The Wharton School",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "cdd9537f3f66",
+  "title": "Universitas Pamulang Students Teach Financial Literacy to Elementary Students",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNmSVRRaThvTThLSi1KV2NhR3k4eGJIN3FnX0RtQWFfQXdDRFkzWDQzQ3ZmQ2ZmY2oyWG1zb0VHS3F1VTBaRDQzRE4yQUdBMnB6eTRMSDFjQTlqMV9ncjFEaTlhQWptWG9DYXhIeV9iSDNPdkZCeWJZRExBblRpdS1ubjV6eVU4MGNkbzJfSnNUVjBRaENRWEpCRU1rLTV6RGJzcWhxcnpZR1BJcDBj?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "JurnalPost",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "0d3769ca021e",
+  "title": "Truth in Lending (Regulation Z)",
+  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
+  "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W)… Effective 2027-01-01.",
+  "source_id": "fr-cfpb",
+  "source_name": "CFPB (Federal Register)",
+  "official": true,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": true,
+  "doc_type": "Rule",
+  "effective_on": "2027-01-01",
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "74c37e26e552",
+  "title": "Today’s CD Rates for November 30, 2026: Highest APYs Range From 4.50% to 5.10%",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTjV1a0otVWFaSkRRQUJPZnc1UnJSaVR1Nmx2V000MDkyRlJFS2wzQ1lUa0xpd0R2TkZmQTRhUmEwd20yM3ZMNnNkM2FrQmMtZEZ5a3RCMXk4WnR0ZmpfRWdTTzlFMVY1Tm9ZU2dwWER0OVVIYm5GU2VsX056MjNqT19RNnY?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSJ",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "a9e44dea39b2",
+  "title": "Today's High-Yield Savings Rates for November 30, 2026: Up to 5.00%",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjFERmZEQTBqLUJlVnRPUEtScUxVR0FlRGpmN1gwSm9CX3pFNWZMLThzRUVEZGN5SUJ6aGd4NFpraE43S2pQVWNKNFJYS2FjbzV3WlE3TmZ0Skc3dWduVXBTSFRWU0dBaWE1WDdoT1hYai1XdGk1ZjFmbzVDZmFNZlB1T1NPWXJFVkI2TDhGY0ZmVkpoLXFSNFR3?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSJ",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "6c7db811c0c6",
+  "title": "Student-debt relief is on the line in a growing number of legal fights",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWhRZEY1cHhpNWJTSWVvWHFra3ZNOTd6MGhMMlZobE9wOGI5ZVBibEgzb1RwZGlaZGZRVno1THNicWg1anJldnBwME9KenIxNHVHZDJPay15eGpnVjliOFBQc0xxbV92ZEQ1c2ZqWnBiR1BTcUlWeUx3TFM1RzB5amR4QTVySTNGOU1zLTlWbkwzeDBhcDJnOVlJWmRwd0lfSDRzaGlad0l0dw?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Business Insider",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "136dcbc16048",
+  "title": "Six in Ten Caribbean Former Students Behind on DUO Student Loan Repayments",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXhDb05pRjJpS0VsSGlkZ25xV0o3SkVjcXlRMExfMHZBZkFUVExxYWZzTFBLZ3ZIRmFtSWY3cEhMaXpmZFp2aXVaVnFJR2pjVVBFNEZEM2p3M3RZZ3JkU3hHVFRoeEFNZkF0Q3NIX3I1WVZyc0o5Z3ZuRWVXWVdMUFdqMlpUT1Fua1c0YTIxamYzanRqd1FfbUZ2Y1ZTcDk1SE83U2lXQnoxS2FfRHBLdE1ldGlfMjNmVHc?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Curaçao Chronicle",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "f38c9f541c51",
+  "title": "Personal finance education ignores class in the classroom",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE1rY1YyR2Y5QkxRVWhuSjJtVVREb3BmWVRwSFFnMUpVYzZuLUdsWUZpQlZ0VlY3NmU1a2h6cl9rNFFsTFZ1akZGR3pEeHpqOUxISTZxdTlsREZBNmpxQWppZE14WlZkQnpBOWlrMHFBSUdBUUh0clJyb2s3QmZObmdUMy1YSWpVN04w?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "Prism Reports",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "e9e58513f4b4",
+  "title": "No Branch, No Problem: How to Deposit Cash Without a Bank Nearby | Banking Advice | U.S. News",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW1rTmdkdW5fVzBBRDk5aW1KU3ZrY0N6c0E1eHZoNTJ3T2Q5VHBzLXpJRlEtWmtZaV92X3ltQ1JXbnBWYUZlZG5YUlcyeV9rbzM5ckVRNVBRSmNFLTNMR3ZTejVNclFxYkE4ZnlXb3gxRFdRV3pwSlVMd1BMYUZZYml5cHVhRHpj?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "U.S. News & World Report",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "be720009a485",
+  "title": "NISM-SEBI financial literacy quiz 2026 sees participation from over 4 lakh students",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQelBlUEdsNzNBeFYzVkhYY0FuRDhXZU14emJWNWh3NHJvWmdtbVNLbzA1S185S1ZxLUZNcGRwUE9ORDVlXzA1Y2JEc3RLU2JfYlBVckxaZVNKM3hzTWI4NEFoVHBvdElqMUtVWXlNX3hYWXhYUkpUblZKdjcyd2lQdjlob3owRDE4bmU4NVRoYVU0M1lPVVU0bmNMdjRqdDFOelZGRUQ0SE5lNkhnTE95QkNJS3hzT3NqNGlpQnZRTlZCdmI4RTdVdG94QU9qbElOV3dReGxIYllMTUlUaVpGcmUwU01UVXR4aEHSAe8BQVVfeXFMTktlUXhyMmFlWGIzYTMzZmF1SFpjUTJQNlZfODgyQjN4MlVEc2NoZlg4d2ZNUmk2V0hOblF2ZE00cjd3R1NCR25IRUczX0NiX3FyNklYbHA2TGpjcEdVcFJfWkdDOHpCbUlQMzZwd0JmOHFPVUFaeXo2MUlObGZ2NnpzWnNWYjNSRThvRXRHOVc5SjFWVFNlSXJ6eGFEQk9lMjhXU2wzY3hmaTRJNUZyUlhVV09MeWNMcFZRSzNlY05weHQwUG14Y0h1U2p1c3ZqcHRMNW1vSTZHeVdrSEt5SzliRi1rVUJ0cWYzUkd6blk?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "ET Education",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "7187742e9d13",
+  "title": "Mortgage Rates Today, November 30, 2026: 30-Year Rates Fall to 7.25%",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0kxSWhGdUF6cFQ1Q1hZNmRwb0JuMmNQV2JFV00ySW9CQUdfLWNzdjRqay05TkRPRV94aVhPcWp0VXlqRnF0UFlaM0ZaNzdPNzdlRjZyOWR0QU9CNDNJVXg5ZlliTktpOFI5amxpcDZpT1hBdXJtcVZsSjJKNTBmQi1ETnlDYW9lOTczWGdJVXFtRFpVMnhiSFZEQlM5aENDb3NxZmIwTQ?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSJ",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "c3b46ccdebcd",
+  "title": "Making Career Readiness a Shared Responsibility",
+  "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/11/30/making-career-readiness-shared-responsibility",
+  "summary": "Making Career Readiness a Shared Responsibility Joshua.Bay Mon, 11/30/2026 - 03:00 AM Maryville College’s career center director discusses how embedding career development into the curriculum can expand access and support student success. Byline(s) Joshua Bay",
+  "source_id": "insidehighered",
+  "source_name": "Inside Higher Ed",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "4c3c43786780",
+  "title": "Inside the Growing Student Loan Fraud Scam and What’s Being Done to Stop It",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3ZuNmRjcVFkX3ZHcFVWSEh5dllnaUlPalZhdi1RckdnbmJYRTVTY214d0tOZGVNYmJWLUZ0Q29QSHRyZGlPSHJvd0dyMl9ic2UwaGFDQjkxSHFIMWhNTWNIM0Z1WVA4UV9faWVSdzkzVU9lN3V3MFJoZkdSaVRHWDVkdlAzRWZtd0lsSDQ0c0FxVW1XTzdNVWNkY3k0U1JLVUIzdm91U2lHQlZF?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Newsweek",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit",
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "774f2f4349c6",
+  "title": "IL bans hidden junk fees Jan. 1: The price you see must include every mandatory fee",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbE1WcDRuTmEwOUYwT2ZULUlqSUZqay1adUtSYXIycXhQQVcyTk96QWZCbVhSdVY5b3JVckNhZk9wQkJLekFxRjEzZ3VhZ1l5Z2RUeWxfM2ltd09idWlrckVJMlJQNjVLb2JCU3p6MmtUNlhGSk84YW9VMmcydE95aEJXN0FzM3ZvbDN5YjMtc1VQbjN5OXJzcDBnQ2FLTG1nMzVvVHFuek1MSkkwRU05Z0hxOC1Hdnc?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "El Cronista",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "d707cccd109b",
+  "title": "How South Carolinians can save on federal student loan interest",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mTjZXSEdQZk9RLTJRREJnNnJ1MU16WExFWFhKeHh6VWp4S1hscktVUVkxS0N2Z05PejVlTmtaVkxQbFlrUWQ2YVBQamlPaTF0WkZHaTN2UjFFdXZmLWx3cDdiS3FmMloyQkRDSzd0WnNaNERHSVNzbm130gF_QVVfeXFMUFpqQTA3RllnX0xOV054T0hKbm5RNXR6M1RHbUhyUjFwNFFCZE9STjU4MjBmTTR4OTRraGRDTWVlYms3LUdfMnVNRmNvamRrb2kydWVhai1HalFsYzlmUDJnMlhReW1SdHBEcGpISGR4UUlRSXhwOHZyNUJVTmRvcw?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSPA 7News",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "becf92d9de60",
+  "title": "Financial and AI literacy for high school students",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjRWM0kxTDJmZHNvekZmWHEzdkRsaEwyRWxLbW0yVlNCS3NtbXJFUS1BdC1iRmZwYXFueFg5QjlxTzllSllRS2NLTGF5aEpiTnRQbXhncXBZdkVPbDhydFplQndJQUlYZTN1OTJrNFg5RjFCRFNqbG9zUUY0eFpmbGpuVjZ5QzRFZ281TnIxaDcwUXpHcmtGSGl5QzIxUmNiUmVKaXppWEJVWUo5ZFQ2MmdIZzJINzAzek5r0gG7AUFVX3lxTE9aNFYzSTFMMmZkc296RmZYcTN2RGxoTDJFbEttbTJWU0JLc21tckVRLUF0LWJGZnBhcW54WDlCOXFPOWVKWVFLY0tMYXloSmJOdFBteGdxcFl2RU9sOHJ0WmVCd0lBSVhlM3U5Mms0WDlGMUJEU2psb3NRRjR4WmZsam5WNnlDNEVnbzVOcjFoNzBRekdya0ZIaXlDMjFSY2JSZUppemlYQlVZSjlkVDYyZ0hnMkg3MDN6Tms?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "The Manila Times",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "aafa7f1c9a67",
+  "title": "Federal Policymakers Can Defuse the Student Loan Forgiveness “Tax Bomb” For Good",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWkdERTgtaWh6NzlZWE5ZWGZtd0FpZWNNMVI1WGthM3pLWEtSclJMd1dlRnJLNGRtbE5id01HZjR2cEhrdWtQUmVta1N5Y2FhUWdxd1cxN3VzZjIwaFdYY3NOSkt1aW1Cc2I5OUtpMVNnVVNSZUZoOEtjSUgySko4b0o4M2tWZWR1U0dxYzJGQXg5YU9QbmxEXzA0eDdRalRveDlpVi1R?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Urban Institute",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "a15e28657c47",
+  "title": "Federal Agencies Target Scammers With DOJ Crackdown, CFPB Education",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1F1cktITmRlTXRLWmhjS24zN0dtTmR4N1lZMXZ5TTd0cWttaWJmSUZRWVRCSXZ1MHhIZXoyWjlxN1ZsOGNFYXR6N1k0b1EzVThpMEhuamNJaUU2NEtFV1dIcFlTUFVDMlVGOEI1eUNiZ1RvRUNzS0ctOWdKdklobWRXMUhMUVF0RU13ZWdOSnNCcDhRZXJVcS0tb3UwYkJzbWFaOGZnUmk?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "ACA International",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "b01ffe4e74f3",
+  "title": "Deal of the Day: Save 25% on Misen's New Stainless Steel Food Containers and Carbon Nonstick Frying Pan",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblBxY3FGTnNiMnBMbDYyN3ZKeEpaOVRDUFlNa1EzZWp0VEY3OU5NbG42RUxPUUZUVU5WaXAwUUQ1RVBqQ2wyempHdG9rN1VjdlQyTnV1RlJ4R2JYcTYxVnYweGpqTXBuNjJOeGgxRUlHRkRxYzB0NGVrMWlWTTFRUi10NEpGZDRM?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSJ",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-16"
+ },
+ {
+  "id": "28b06fc84986",
+  "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlhMSS00X1lXMDRSSXFlWHdMczJTNlV4bENtSTVYQmU2dFdhcTlGdl9HbnFlMnh6T3lIWFhUWks4RFRGMzByR0pETXUzbWwyek83dDRmeVpoTDJKa1p3aVVWRGozX0NGaG9DYWhNQ0tPbnEzMTdJbDlvT0RNSkd1djV1aV9PNVR4eFpWTzNUNHpMbC1kOURxSEowVU5JUVd5?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "FOX 5 New York",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": true,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "7daf7a45e869",
+  "title": "Consumer Leasing (Regulation M)",
+  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
+  "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the… Effective 2027-01-01.",
+  "source_id": "fr-cfpb",
+  "source_name": "CFPB (Federal Register)",
+  "official": true,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": true,
+  "doc_type": "Rule",
+  "effective_on": "2027-01-01",
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "22fc3000c772",
+  "title": "CNBC Points Pro: How do credit cards affect your credit?",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43c2xwa1JGVVF1cDVpVjNXNzJtbm14N1MtRkgwSnlhVlN0bUZldEMyVHhQWndUQ254ZVplQXVhdWhQdWtWc1loWDhRbDl3ZW9JWTU3RVRoazB2eGtXb2Jhek9VTmh2M1dvQVRuRmRfb2NjX3pm0gF6QVVfeXFMUDVwa3hMNGV2dGFzZk0xaXk0MUstVVhoV2dwQkt2VzZfRlExYWpENE1xQlYzLVBsTEgtbUJkZEZtWk93djJlWmc3dUswTnAyNTJBd1hiLU0wYjl3elZFU2NFOThMclJYWURPS0VBdGJfdV9RQm9UM2RQaWc?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "CNBC",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "a07d2f36543f",
+  "title": "CFPB/Fed/OCC increase exemption thresholds for HPML appraisal requirement, Regulation Z and Regulation M",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejlsVlVucHAta0VPWXMzNi1HeGJCTW1qTW84QVpsWVZONDlvMEJWWFl3NkV6YldsUUpheGh6OUNaejRieElNMDBabFJOM2ZxVnNZOEFUOENhT3BwN3RjSkNIWGlWNjJONW02c09wOFlPRjVqLXNCRDVZal9oTTBVT3lwZmxrUFdhbG5USnJOVVg1YUpvazNwZlpBM1RDc0VwdGdOMmtWS1htbGhaT2xneklSQdIBuAFBVV95cUxQaGVCUzF1NVQ2N3Nyb3VnZURpd2h5SklRWmxiY3ZUSThKSW40YVhQdUFkeXdWZk1mZ2FoMWVTU21mVERtaEg3ZkoxcERVWFU0bC1pSjdVYlgybGRPRXpzQ1ZyNGlHYVgyeUE4aDkxSFg0MUFyM2dWNkd0bTk1V3pLc1hrczRFVW9sNTlJTFR2eC1LUDRjSWVaSDRzZWd5d3hYVENaaEEtY1d5UUplSFZSaEFJMHl4aFhm?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "The National Law Review",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "719487cd63eb",
+  "title": "Buy Now, Pay Later Apps’ Usual Thanksgiving Bump Moderates",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZVhjaC14UnJ2TEN4NXdvUlZWbEZObnNjTkF6bFJLSnBKYVJBUi1pcm9qczMzMXVEMXhXTUZQd2hnRVlIMUVZNHVaLVREQ2hKSjFDX044ejc?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "www.tokenpost.com",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "72fa2f2ebf76",
+  "title": "Behind on Your Mortgage? A Narrower CFPB Rule Is Coming",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGpBX0lRVjZ2MFBOWDM4a0NIRkNtLVVFTzJ0LVRzQ3pram01ZlQ5eDFEd3dhdXRwUVNTeE9PSmFidHZkSkUwMndGNEJBOU9fOTRfN1I3UkdYU1FWd2k1QnBZNFVLSUI4d21XamRmbV9wa1hqRGtZRkh1TXJXUFFaZFhocFp2S2FBSWIzaE13?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "The Mortgage Reports",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "dfa550f02d30",
+  "title": "Ask a Student Loan Expert: Are Private Loans Better for Parents Now?",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXJqSWpiSjFUTlBncE05S29rVmJPSTduNTdZNS1LVlI2YVF3UEZKWUlabndTQ2F4NmhBdkp5dTB2SGxicWstVU9KaXpmdVhYN3hzMU9wTlczdVduZWQ3cWNSRUN4aVBPcnV4MEdHYXBPX3dvVDhCRFNXZHpNZFhwTnFuT2VTazJrZ2lWbXVoU2JzS0pmYWpQd0FiN1k0bTVCMmZtbw?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "US News Money",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "8f706dfe71e1",
+  "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+  "summary": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exempt from these requirements, adjusted annually based on any annual percentage… Effective 2027-01-01.",
+  "source_id": "fr-cfpb",
+  "source_name": "CFPB (Federal Register)",
+  "official": true,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": true,
+  "doc_type": "Rule",
+  "effective_on": "2027-01-01",
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "8baec82ee076",
+  "title": "About 32 million Americans have no credit score. Most already have a credit file.",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHd3QURlRm1GM193TXdNSU9Ybk9HVjJ1ZHBGWkotU2dRcHUtVFpkVHhLVnpPdFJUeXY4bGdUQTFHZE5SbDhJbDdhN2FlS2I5MEtpenBpV19XN0lETy1WNE05dVgwaHYxSnhtb3hrZ3dseUFnM2d2Mk80Zkw0YWd4NEJVTmgtNFJhR3hOcXdtR2lYd05uUnJJSkJSSWNNeVZsY2d4VlBSRzNMb19BU1pGUg?oc=5",
+  "summary": "",
+  "source_id": "gn-credit",
+  "source_name": "Opelika-Auburn News",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "98841ec9d33f",
+  "title": "5 Life Insurance Moves to Make Before the End of 2026",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFNNUkprUUdmOUFJOWMzaFREVFVZdlVoT0FNUi0zRzItajl1TktVbW4zNUNjUjFncjlBYkVNRG1SRUQ4eW5qQ2NqVFJiZUJ4a0czbm9JTWJjQUh3SnNhWlduRkQ2OFdxRjhfQ2lzYXhWWUtUb0lSeWJvMnBTaHVERWJ1WEoyUDhhY3dEOERoTnROci1E?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "WSJ",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "464140e641a3",
+  "title": "210 Participants Attend Seven Financial Literacy Sessions; Minister Marinka Gumbs Expresses Gratitude.",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb0ZRLWFFVldDUnVNNm5teW1LM2ViQUFXNFluWmstcjZTSFN2MjdsUVB5UGNSWU9RSERtTzY3TmhGYUxYQnlQVk5KX2JBbGVaZzJPQXdoUHd1Zi14RzBhTWdGczRxMVdQWmhLaExxcFJBbElwSkQtSGdwdGJyakU2Yl8zeWxJazQzd3F2dm0xWjVqS3ptSWlTRU9EWW9rN0VMUmlFcDU3MVhUMWpXUGlIaFc2YWUxc043aVlJcWV4V0R4V25YZWdrZjV0LVkwUGE2dnF3Qi1WdEZBNk80WW1UUVk0eDl4SGdaYmNzVEYxY1VLMURScGJBN3FONzg?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "SMN News",
+  "official": false,
+  "published": "2026-11-30",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "aa457d7e4b9d",
+  "title": "Student loans and the labor market: Evidence from merit aid programs",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1F3dHJ3VS1rQmVHTnBRVmVDdGs5a050THBkRHJpWHVhQ0p1TUhoLVRBMWQySmV3RXdPTTROdVU4WUpvYWRuUVFvU19RVElxNUxPYmlRZW9jZWVmbHNXalExS2J5eU04ekVGUkRXcHl5THkyRmhxbC1jUmxCTTBUTk5QODNkWkZBSDVWcFZLU05KeWF3THp3Y1JnMFdYUFRnS3lOSDNOTUhNZU9PVjRjMXI1YlgzMDdiQzhr?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Equitable Growth",
+  "official": false,
+  "published": "2026-11-29",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "e71179b15282",
+  "title": "Schoolchildren set for lessons on AI and financial scams - as science and geography face content cuts",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzRkOXJIbnpfdjdZVUczWHdmRzk4NEQzLTc2VkJZeHZLVkFGY01TYUE1eEs2YU5WUnk4RlJadlVEVjFSX1dpc1V3c2g5WWFjMm5TdjRfMG4tUUxtaWRJblI5S0RfQlJfSmVLZUlpNnRYNExMMVJkdFgyRFJnRWRSSl9CTWpHM2FlcGJiRlN4N2pyUmxZMEwxd0dzd3R0U3NXSi1WcTBNVGJ5RzFENnBIX2F3RjJaVEp4?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "Sky News",
+  "official": false,
+  "published": "2026-11-29",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "cddb88003d13",
+  "title": "Major Student Loan Changes Are Coming: What Borrowers Need to Know",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUi15bGkzcEs0eFdISjEyZVh1NmFSekM0aWhqLXVnWllUdGJJcHh1c2xBVDJhakVCOUVTb3FoeVo4cjRZMEktdFlwVGlBRk5UVWxZNExwNnR1cm8?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "National Urban League",
+  "official": false,
+  "published": "2026-11-29",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-02"
+ },
+ {
+  "id": "6efa87f973aa",
+  "title": "Penn Med initiative offers loan repayment incentive to clinical students",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkpXOTc5eUZmWTdKU2RkTjd3SkFtd0lwUGhEbm1kYUlxd1dEQ2VHcmt1aU1UUE1Md09oU1QzUzJKbGc0QmY4NVBkRVYwQUlUWEFjOG50YS1YWEpEWG5GWkYxaUQtOXZyQkhOd2VoVmNRRWk2dURsMFNUVll4NWw2TVFaZm5DMnV0SmZxUHcyYzh2cFpn?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "The Daily Pennsylvanian",
+  "official": false,
+  "published": "2026-11-28",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "a103c0010ef7",
+  "title": "Minnesota PSLF borrower restores payment credits after Education Department count cut",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnRCY0szSlNZSjJyekpvN21YaUFlWmlrdVE0UlNuWVVlMWx1NHE3d0F4NndscUZWQ292ay1qR20xSmtmcG9LVDdEOTJ5MlQ0azJPbE8xa1J5VVkwb2ctMWkyd3hWdnVCR3lGYTRnZkttcHI5cDE4R1JMc05EMXR6SEtRdFZlTXBiTEllelVVNHpjWjJlRHZlSA?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "Traders Union",
+  "official": false,
+  "published": "2026-11-28",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "a1a25e24e566",
+  "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkFtcG04U2NNcnFCOVVSSVNsXzd5UDdlSXRjYU5rc1pmLVRiRmozZG9qN3lray1IeVJNMEg5dXpKWXVQUG9maEdFRWkyWkQ0Y2hvNFFvLUw0YWFMdm44SzI5WXJrMUUzY3FNZVZLaXQ0Z1owTUFJRm5QNVh2ZzRUaFpWU2hqSWpzZU1nWE13ZknSAZYBQVVfeXFMTkdLUlMxc3FhaFp5Zk5WWjh1VHU4VG80R0QwV3l6Skt3VGtNY3lvTzBZQlhWVjhHUE1pSU9taGJoSGJGT1FWd050TWVmS2cyMmVHZ3ZkS2FTekJCTXVZX0E3Q0liMVp6MFRlcnBPN3pEWm9MWVVjZkE4Q2lsZkFDcGNNSmx6empqQjZxTlBHdldXd0I5U0lR?oc=5",
+  "summary": "",
+  "source_id": "gn-student-loans",
+  "source_name": "CNBC",
+  "official": false,
+  "published": "2026-11-28",
+  "topics": [
+   "student-loans"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "5cc2c2a5394e",
+  "title": "ESM DECA hosts financial literacy fair",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb2FfcktBdnRaY3Y2czI2V2ExZGU1YlJyZEswcFpZZHdQUkYwVjFqWnpUR0ppNFVBckdpYVQtUzRVNmw5RHRUeWgyMFFaNVV4eE1aTlBLclYwMDJ0alZpMzFoX1U1MlJfT2xmVlNxZHBydEF0SGtOT200X0RWdDRmMTBtOWtmR1d2YWdzWVpMRXhwanVwbXNqRkxNeFZ1UF9lLWg2WHR1Q1JQVkVrWkVidWUwbjBJRmJ1RWRqdWRmalVrSWlVUWpQOHR2WHg0T1diODMxcVNlaw?oc=5",
+  "summary": "",
+  "source_id": "gn-teaching",
+  "source_name": "Eagle News Online",
+  "official": false,
+  "published": "2026-11-28",
+  "topics": [
+   "teaching"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "37f2b5e5d7e0",
+  "title": "Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans",
+  "url": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-smaller-loan-exemption-from-appraisal-requirements-for-higher-priced-mortgage-loans/",
+  "summary": "The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced mortgage loans that are subject to special appraisal requirements will increase from $34,200 to $35,500.",
+  "source_id": "cfpb-news",
+  "source_name": "CFPB Newsroom",
+  "official": true,
+  "published": "2026-11-25",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "29d383e480d2",
+  "title": "Agencies Announce Dollar Thresholds for Applicability of Truth in Lending and Consumer Leasing Rules for Consumer Credit and Lease Transactions",
+  "url": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-applicability-of-truth-in-lending-and-consumer-leasing-rules-for-consumer-credit-and-lease-transactions/",
+  "summary": "",
+  "source_id": "cfpb-news",
+  "source_name": "CFPB Newsroom",
+  "official": true,
+  "published": "2026-11-25",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "4f6177edd042",
+  "title": "CFPB Joins Department of Justice and Other Federal Partners in Anti-Scam Efforts",
+  "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/",
+  "summary": "The CFPB joined the Department of Justice and federal partners to announce new and ongoing anti-scam efforts and protect consumers from financial fraud.",
+  "source_id": "cfpb-news",
+  "source_name": "CFPB Newsroom",
+  "official": true,
+  "published": "2026-11-24",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
+  "id": "79b2b1c61821",
+  "title": "99 Percent Invisible: Know the Score",
+  "url": "https://www.nclc.org/99-percent-invisible-know-the-score/",
+  "summary": "Airing on November 17, 2026, Chi Chi Wu, director of consumer reporting and data advocacy at NCLC joined Episode 692 of the 99% Invisible Podcast for a discussion of how everyday Americans are judged by a three-digit number they didn’t ask for and can’t escape. Your credit score. The credit score is much less objective… The post 99 Percent Invisible: Know the Score appeared first on NCLC .",
+  "source_id": "nclc",
+  "source_name": "National Consumer Law Center",
+  "official": true,
+  "published": "2026-11-24",
+  "topics": [
+   "consumer-credit"
+  ],
+  "urgent": false,
+  "doc_type": null,
+  "effective_on": null,
+  "comments_close_on": null,
+  "first_seen": "2026-11-30"
+ },
+ {
   "id": "7b70775a8b8c",
   "title": "UPN Veteran East Java Communication Lecturers Empower Kopi Kluncing MSMEs with Financial Literacy and Digital Marketing",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlBPVFY1a3VnNVMyZG1ielVlUU5XSEhnT24taDZtMkg4Q1REamZzeXVnU1MtS3k3NUM1b2NkcktlV0hPb3B1RE1acS11cmwxRWFrQk1XWC16bUtNMWJubkRuRE93cGFXNHFwTzFick42d0dybVR4S0JXSkg2cmw2OWRYZFZlSWRBWUNseW9mTWM1Ul9XdkxVMHFoclk4RURrOEEwTGZZdnphQQ?oc=5",
@@ -1442,24 +2181,6 @@
   "first_seen": "2026-11-16"
  },
  {
-  "id": "b01ffe4e74f3",
-  "title": "Deal of the Day: Save 25% on Misen's New Stainless Steel Food Containers and Carbon Nonstick Frying Pan",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblBxY3FGTnNiMnBMbDYyN3ZKeEpaOVRDUFlNa1EzZWp0VEY3OU5NbG42RUxPUUZUVU5WaXAwUUQ1RVBqQ2wyempHdG9rN1VjdlQyTnV1RlJ4R2JYcTYxVnYweGpqTXBuNjJOeGgxRUlHRkRxYzB0NGVrMWlWTTFRUi10NEpGZDRM?oc=5",
-  "summary": "",
-  "source_id": "gn-student-loans",
-  "source_name": "WSJ",
-  "official": false,
-  "published": "2026-11-16",
-  "topics": [
-   "student-loans"
-  ],
-  "urgent": false,
-  "doc_type": null,
-  "effective_on": null,
-  "comments_close_on": null,
-  "first_seen": "2026-11-16"
- },
- {
   "id": "a0565329939a",
   "title": "CFPB cross-moves for summary judgment in defense of Regulation B amendments",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGdmWVk3ckE5QjNTa1Y0YzFyYnJabjJCWG9wdjg5NFVYTENTVk54NmotSzZ3dUc4bGNCTjIzZ09xZktxelhZdlpCWnpnRHdXX004V3F6emlZMWZSNzN0ME54YkhrRFdDcTJoWS1YRGsxLW1nZEhtX1pCZzRkeWU1NktRTUdrMkk?oc=5",
@@ -2490,24 +3211,6 @@
   "effective_on": null,
   "comments_close_on": null,
   "first_seen": "2026-11-09"
- },
- {
-  "id": "cddb88003d13",
-  "title": "Major Student Loan Changes Are Coming: What Borrowers Need to Know",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtUi15bGkzcEs0eFdISjEyZVh1NmFSekM0aWhqLXVnWllUdGJJcHh1c2xBVDJhakVCOUVTb3FoeVo4cjRZMEktdFlwVGlBRk5UVWxZNExwNnR1cm8?oc=5",
-  "summary": "",
-  "source_id": "gn-student-loans",
-  "source_name": "National Urban League",
-  "official": false,
-  "published": "2026-11-07",
-  "topics": [
-   "student-loans"
-  ],
-  "urgent": false,
-  "doc_type": null,
-  "effective_on": null,
-  "comments_close_on": null,
-  "first_seen": "2026-11-02"
  },
  {
   "id": "02494d99a69e",

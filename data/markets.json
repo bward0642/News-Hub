@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T21:56:03+00:00",
+ "fetched_at": "2026-11-30T23:11:08+00:00",
  "indicators": [
   {
    "id": "SP500",
@@ -1065,15 +1065,39 @@
  "brief": [],
  "releases": [
   {
-   "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
-   "url": "https://www.bea.gov/news/2026/outdoor-recreation-economic-statistics-us-and-states-2025",
-   "summary": "The value added of the outdoor recreation economy accounted for 2.3 percent ($704.2 billion) of current-dollar gross domestic product (GDP) for the nation in 2025. Across states and the District of Columbia, value added for outdoor recreation as a share of state GDP ranged from 6.1 percent in Hawaii to 1.0 percent in the District of Columbia.",
+   "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer…",
    "source_name": "Bureau of Economic Analysis",
    "official": true,
-   "published": "2026-11-18"
+   "published": "2026-11-25"
+  },
+  {
+   "title": "Personal Income and Outlays, October 2026",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of…",
+   "source_name": "Bureau of Economic Analysis",
+   "official": true,
+   "published": "2026-11-25"
   }
  ],
  "fed": [
+  {
+   "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+   "summary": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Brasília, Brazil (via pre-recorded video)",
+   "source_name": "Federal Reserve — Speeches",
+   "official": true,
+   "published": "2026-11-25"
+  },
+  {
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "source_name": "Federal Reserve — Monetary policy",
+   "official": true,
+   "published": "2026-11-24"
+  },
   {
    "title": "Cook, The U.S. Economy in Global Context",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -1099,126 +1123,110 @@
    "published": "2026-11-19"
   },
   {
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "source_name": "Federal Reserve — Monetary policy",
-   "official": true,
-   "published": "2026-11-18"
-  },
-  {
    "title": "Barr, Investing in America’s Underserved Communities",
    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
    "summary": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
    "source_name": "Federal Reserve — Speeches",
    "official": true,
    "published": "2026-11-18"
-  },
-  {
-   "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-   "summary": "Speech At “Navigating the Future of Banking and Payments,” The Clearing House Annual Conference 2026, New York, New York",
-   "source_name": "Federal Reserve — Speeches",
-   "official": true,
-   "published": "2026-11-17"
   }
  ],
  "commentary": [
   {
-   "title": "Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China",
-   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-   "summary": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia— until he reversed course",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
    "source_name": "CNBC — Economy",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-30"
   },
   {
-   "title": "Nvidia surge: What investors should do with the stock and the AI trade now",
-   "url": "https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html",
-   "summary": "The market is loving the return of Jensen Huang, but investors and lawmakers have their guards up.",
+   "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+   "summary": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
    "source_name": "CNBC — Investing",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-30"
   },
   {
-   "title": "The biggest money-making energy trade looks over. What to buy instead",
-   "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html",
-   "summary": "The epic boom in refinery-related stocks is unwinding.",
-   "source_name": "CNBC — Investing",
-   "official": false,
-   "published": "2026-11-23"
-  },
-  {
-   "title": "Nasdaq Soars 1,471 Points as Jensen Huang Returns to Nvidia: Stock Market Today",
-   "url": "https://www.kiplinger.com/investing/stocks/nasdaq-soars-1-471-points-as-huang-returns-to-nvidia-stock-market-today",
-   "summary": "Jensen Huang's return as Nvidia CEO sparked a historic $1 trillion surge for the chip stock — and lifted the Dow and S&P 500 out of correction territory.",
+   "title": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+   "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today",
+   "summary": "Tech stocks started the week on solid footing, with Anthropic, Palo Alto Networks and Cloudflare among the day's biggest gainers.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-30"
   },
   {
-   "title": "Year-End Real Estate Investing Q&A on Opportunity Zone Funds",
-   "url": "https://www.kiplinger.com/real-estate/real-estate-investing/opportunity-zone-funds-q-and-a-with-industry-experts",
-   "summary": "As year-end approaches, investors have a unique opportunity to make tax-advantaged, long-term real estate investments through Opportunity Zone (OZ) funds.",
+   "title": "2 Sectors, 4 Stocks to Buy This December",
+   "url": "https://www.kiplinger.com/investing/stocks/2-sectors-4-stocks-to-buy-december-2026",
+   "summary": "We're not relying on Santa to surprise us with gains in December. We're looking to the data and Wall Street pros for insight into which investments could work.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-30"
   },
   {
-   "title": "Copper's Bull Case: 3 Less Obvious Stocks to Invest In",
-   "url": "https://www.kiplinger.com/investing/commodities/coppers-bull-case-ways-to-invest",
-   "summary": "Enthusiasm for copper has grown and tightening supplies could cause prices to heat up further. These three routes could allow investors to bypass the crowds.",
+   "title": "Year-End Tax Planning for Investors",
+   "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-planning-for-investors",
+   "summary": "There are four points you should pay attention to in your tax planning before December 31 if you're invested in the market.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-30"
   },
   {
-   "title": "Nvidia and the TSP C Fund: How Much Can One Stock Matter?",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LOEFBQVFOM2tiMjhmeERhVXdXUzBEUUlvSUFLSUpudzh4SlBhUHhDV19FQ3l0ZUFHLXpXNTFpeHJ4aGM0S0ZTZkllX2YyS1NOYUFiUU5CMEREWnJmSTlQOWpjTm5nRHVJ?oc=5",
+   "title": "How Rising Interest Rates Affect Your Next 1031 Exchange",
+   "url": "https://www.kiplinger.com/real-estate/real-estate-investing/1031-exchanges-and-rising-interest-rates",
+   "summary": "Higher borrowing costs don't change 1031 exchange rules. But they can wreak havoc on the numbers inside one, starting with the debt. Here's how to handle it.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-11-30"
+  },
+  {
+   "title": "Bear Markets Back on the Menu — Week in Review",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0I4N29Rcy1UejFCSy1yWWVpWW5SZGpYSFFzbkpuZGR6U1Z0S1lLaXlLeldYNGZpYTh5Rnl1RVR3aTlYWU56MU51YWZqeHA4NHdrLXRDREhsTWhpcmlhaXpQdVR3OTRXSUJ1eGFWbWZFMFFINV95QWd0bE9LRVpNano0QktIVThzWFZBbFlTTVlmNXdWUUE?oc=5",
    "summary": "",
-   "source_name": "MyFederalRetirement",
+   "source_name": "Bitcoin News",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-29"
   },
   {
-   "title": "The National Police have revealed Khimprom's rates for purchasing information and exerting pressure on officials",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbi1oYU12QloySmhkQXBmLXY1MjNPQ3d6RjRlMXNfSjJrU2RSYWNldncyUWpsTVdGeTFaemdBSjZDc2NpbHFNSGp1UU9yaEEwOHZEbUpja0pnclBKUXAwemRCOE9Ob2dRWVlzN013MFVScVdybDVrcUxDdGF5cDFDREVIQmJVMlp1LWRoaEFGWWlpRXZVa0VZcE4xV0pUR3VyaGdaX0tDeGVGYkQ4MXpEY0tMand5RG1JYlNZUEFET1dab1pxbTRSRC00ckVwZUxlYkJVZW9FSy1zb1NHZGZHX3NjLXXSAeoBQVVfeXFMTlh3NlhLck1ibTVVT3Nkd2hZOFgyVVVTUjB4bzdISTFDV3IzdmpmVl84QXV0Q1VsUXFQTUNwTnRiQlZyd1ZUQUlaaHo0X0VUT2t0bEd2aWVEaFUzUzI5djZKWWU5cXhRNXp5bm03M1BXeWd6UGh3bkVGYWtTQ3V3cHhQMjBtVkI3MTlsRlkxdFVJdURaN0xZS1hsTmNQaFVTbGNjR0ZiRV84Xy1fVVp4VkZqUUpNcWtuam1NaDJxRFV4aXAtNWdFS3MyNS1YUTFQM3pZWkhoalRkTUhubXMwZW8xZjlTVHNlclV3?oc=5",
-   "summary": "",
-   "source_name": "LIGA.net",
+   "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+   "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+   "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+   "source_name": "CNBC — Economy",
    "official": false,
-   "published": "2026-11-23"
+   "published": "2026-11-28"
   },
   {
-   "title": "Ukrainian Railways' freight rates will increase by an average of 15% starting January 1: draft order",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRU9GQWh3RF9aNkdVdVRZS2hoWC1LMFVNZUtTX20tekRGVmh6Ny1abEoxYUdxYTNOUVh5ZWtHQ2JOVEZaelF6a1hXX3RGMjkzSUhmcHFPN0ttMmMwTTVod3dnUl9PTi1BUUswRmZBQ21JT0xzQ3VSdUEyeXM4allITmZQZlZrRi05VUpORDI2Tkc3Q0JCZW9JT2FxRXloM28yNmhKdFpoU2tDSEc1NkJHNktSTUhtaHgyWWhic2tvaVV6aVFRcGVScTJxQTJOZ2Zqd1HSAdcBQVVfeXFMT29DNFdadGxjaDY2cXB6YUhvenE0d05WNmJJQTZqdVktYjNuUzNVd1puZFo4NjR2ZWU5bHROSTlfaVktY3Vvdi1odmQzYzBZckhFeHE1blk3aHZfVy1PNy1kYkNraWF0TGVvMkdZOFQtSWt4b0t1QW9fLWtTYkI5bS00R050dVdIRzVJU002ckw0bmFBbU9nUGc5elVUeDd4LXRrbXNEUG1ZUGZZUTNGRjN6OXFWenc5VzkzSk4tdEU3bllUZzNvbDJHTTFrZXAyWUlyWWpIcnM?oc=5",
-   "summary": "",
-   "source_name": "LIGA.net",
-   "official": false,
-   "published": "2026-11-23"
-  },
-  {
-   "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
-   "url": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
-   "summary": "Wall Street analysts can help shortlist attractive dividend-paying stocks, as their recommendations are backed by thorough analysis of a company's financials.",
-   "source_name": "CNBC — Investing",
-   "official": false,
-   "published": "2026-11-22"
-  },
-  {
-   "title": "The Nasdaq is in freefall. Here's one stock to look at",
-   "url": "https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html",
-   "summary": "Elevated options premiums are creating an opportunity in Amazon",
-   "source_name": "CNBC — Investing",
-   "official": false,
-   "published": "2026-11-22"
-  },
-  {
-   "title": "Financial Adviser Fees: The View From a Consumer Advocate",
-   "url": "https://www.kiplinger.com/investing/wealth-management/consumer-advocates-take-on-financial-adviser-fees",
-   "summary": "When it comes to financial advice, how can you tell you're getting your money's worth? The first step is knowing what help you need before hiring an adviser.",
+   "title": "How Fixed-Rate Annuities Can Boost Safety-Net Savings",
+   "url": "https://www.kiplinger.com/retirement/annuities/how-fixed-rate-annuities-can-boost-safety-net-savings",
+   "summary": "Income annuities and CD-like MYGAs offer guaranteed income and tax advantages that make them well worth considering for your fixed-income allocation.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-22"
+   "published": "2026-11-28"
+  },
+  {
+   "title": "In Private Markets, the IPO Is the Exit, Not the Entry",
+   "url": "https://www.kiplinger.com/investing/ipos/private-market-investing-the-ipo-is-the-exit-not-the-entry",
+   "summary": "Most of a company's growth happens long before its public debut, so buying into a hyped IPO usually means you're just helping early investors cash out.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-11-28"
+  },
+  {
+   "title": "GOOGL Stock Week Ahead: Levels and Scenarios for November 30 – December 4",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVQ2Wm85V3lpbzAyVkQtX2VZWnhnQzVaSlk0U1lsLVA4NjZkWmd1ZDBuVWtoakFwUmhPSVhQaDQtS2hSRTQyd0F1V3dpU0pjcmNiME0zMU5DZ0RwaEVBR01JN3pEMmNoaUt5cHQ0NzdrcDdYWXNfb2pNRlY3ZDJ2cV9RcWxWZTBPdWlmalhHdDdBdmstRGMxd1p2U0lHM0twajZPU29PQTlxeFl6Q0E?oc=5",
+   "summary": "",
+   "source_name": "JournalArta",
+   "official": false,
+   "published": "2026-11-28"
+  },
+  {
+   "title": "Lloyds Stock Week Ahead: Levels and Scenarios for November 30 – December 4",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2YzRUxUVlJyb3RhYmliV0lockF1akwyUGU5VHVJSGRRVDZTei1ZZlh4TVpBY1pGX244ZFN4UTJxT3F1MXlIaUJPNUhTSzFNM1JQYnowQTN3eVM4RG1LMDhHV1Q2TkJJU0hBQUdIRUFHVTc4bm0xY0k4cDdZY2JrX0U3MHZSUVM2R0R0Y3oxdk9ENUVWbXk4SGdoaEMzV1VkNW1FUEx3SHB3Zy1wOGlz?oc=5",
+   "summary": "",
+   "source_name": "JournalArta",
+   "official": false,
+   "published": "2026-11-28"
   }
  ],
  "failures": [

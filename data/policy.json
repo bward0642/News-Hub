@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T21:57:04+00:00",
+ "fetched_at": "2026-11-30T23:12:09+00:00",
  "default_state": "PA",
  "states": {
   "US": "Federal",
@@ -56,6 +56,44 @@
   "WY": "Wyoming"
  },
  "items": [
+  {
+   "id": "0d3769ca021e",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Truth in Lending (Regulation Z)",
+   "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W)… Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-11-30",
+   "source_name": "Federal Reserve System, Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "7daf7a45e869",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Consumer Leasing (Regulation M)",
+   "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the… Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-11-30",
+   "source_name": "Federal Reserve System, Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
   {
    "id": "72ab90536236",
    "kind": "official",

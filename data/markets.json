@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T23:11:08+00:00",
+ "fetched_at": "2026-12-07T23:39:47+00:00",
  "indicators": [
   {
    "id": "SP500",
@@ -1065,20 +1065,12 @@
  "brief": [],
  "releases": [
   {
-   "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer…",
+   "title": "GDP by County and Personal Income by County, 2025",
+   "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged…",
    "source_name": "Bureau of Economic Analysis",
    "official": true,
-   "published": "2026-11-25"
-  },
-  {
-   "title": "Personal Income and Outlays, October 2026",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-   "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of…",
-   "source_name": "Bureau of Economic Analysis",
-   "official": true,
-   "published": "2026-11-25"
+   "published": "2026-12-02"
   }
  ],
  "fed": [
@@ -1097,136 +1089,104 @@
    "source_name": "Federal Reserve — Monetary policy",
    "official": true,
    "published": "2026-11-24"
-  },
-  {
-   "title": "Cook, The U.S. Economy in Global Context",
-   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-   "source_name": "Federal Reserve — Speeches",
-   "official": true,
-   "published": "2026-11-20"
-  },
-  {
-   "title": "Waller, Opening Remarks",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-   "summary": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-   "source_name": "Federal Reserve — Speeches",
-   "official": true,
-   "published": "2026-11-20"
-  },
-  {
-   "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-   "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-   "summary": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America: Progress, Challenges, and the Road Ahead,” Brasília, Brazil",
-   "source_name": "Federal Reserve — Speeches",
-   "official": true,
-   "published": "2026-11-19"
-  },
-  {
-   "title": "Barr, Investing in America’s Underserved Communities",
-   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-   "summary": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
-   "source_name": "Federal Reserve — Speeches",
-   "official": true,
-   "published": "2026-11-18"
   }
  ],
  "commentary": [
   {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+   "title": "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today",
+   "url": "https://www.kiplinger.com/investing/stocks/nvidia-tesla-drag-the-nasdaq-down-360-points-stock-market-today",
+   "summary": "Several mega-cap stocks tumbled Monday after Nvidia officially delayed its 10-Q filing and Tesla and SpaceX ended merger talks.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "December Fed Meeting: Live Updates and Commentary",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+   "summary": "The December Fed meeting is the biggest economic event this week, with Wall Street wondering what Chair Warsh & Co. will do with interest rates.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "Is a 401(k) Auto-Increase the Right Call This January?",
+   "url": "https://www.kiplinger.com/retirement/401ks/automatic-escalation-401k-what-could-that-money-do-elsewhere",
+   "summary": "Automatic increases to 401(k) contributions push retirement savings up a percentage point at a time. Could that money help you more in another way right now?",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "2027 Opportunity Zone Reset Changes the Capital Gains Math",
+   "url": "https://www.kiplinger.com/taxes/tax-planning/new-opportunity-zone-rules-what-to-know",
+   "summary": "Opportunity Zones aren't just for real estate investors. New rules make them worth considering if you need to manage capital gains and diversify your portfolio.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
    "source_name": "CNBC — Economy",
    "official": false,
-   "published": "2026-11-30"
+   "published": "2026-12-06"
   },
   {
-   "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-   "summary": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
-   "source_name": "CNBC — Investing",
-   "official": false,
-   "published": "2026-11-30"
-  },
-  {
-   "title": "Stocks Close Out Volatile November With a Win: Stock Market Today",
-   "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today",
-   "summary": "Tech stocks started the week on solid footing, with Anthropic, Palo Alto Networks and Cloudflare among the day's biggest gainers.",
+   "title": "Plan Your 2027 Roth Conversion Now (and Other Year-End Tips)",
+   "url": "https://www.kiplinger.com/retirement/retirement-planning/shield-retirement-savings-from-rising-prices",
+   "summary": "In retirement, an annual review of your investments, spending, and estate and tax plans is sensible. Inflation is now making it more important than ever.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-30"
+   "published": "2026-12-06"
   },
   {
-   "title": "2 Sectors, 4 Stocks to Buy This December",
-   "url": "https://www.kiplinger.com/investing/stocks/2-sectors-4-stocks-to-buy-december-2026",
-   "summary": "We're not relying on Santa to surprise us with gains in December. We're looking to the data and Wall Street pros for insight into which investments could work.",
+   "title": "How to Land on the Winning Side of Inflation and Rising Prices",
+   "url": "https://www.kiplinger.com/personal-finance/inflation/how-to-beat-inflation-and-rising-prices",
+   "summary": "You can protect your wealth from inflation by building a healthy spending margin, locking in fixed-rate loans and owning appreciating assets like real estate.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-30"
+   "published": "2026-12-06"
   },
   {
-   "title": "Year-End Tax Planning for Investors",
-   "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-planning-for-investors",
-   "summary": "There are four points you should pay attention to in your tax planning before December 31 if you're invested in the market.",
-   "source_name": "Kiplinger — Investing",
-   "official": false,
-   "published": "2026-11-30"
-  },
-  {
-   "title": "How Rising Interest Rates Affect Your Next 1031 Exchange",
-   "url": "https://www.kiplinger.com/real-estate/real-estate-investing/1031-exchanges-and-rising-interest-rates",
-   "summary": "Higher borrowing costs don't change 1031 exchange rules. But they can wreak havoc on the numbers inside one, starting with the debt. Here's how to handle it.",
-   "source_name": "Kiplinger — Investing",
-   "official": false,
-   "published": "2026-11-30"
-  },
-  {
-   "title": "Bear Markets Back on the Menu — Week in Review",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0I4N29Rcy1UejFCSy1yWWVpWW5SZGpYSFFzbkpuZGR6U1Z0S1lLaXlLeldYNGZpYTh5Rnl1RVR3aTlYWU56MU51YWZqeHA4NHdrLXRDREhsTWhpcmlhaXpQdVR3OTRXSUJ1eGFWbWZFMFFINV95QWd0bE9LRVpNano0QktIVThzWFZBbFlTTVlmNXdWUUE?oc=5",
+   "title": "Week In Review (Dec. 4, 2026): The Great Warren Buffett Dies At Age 96 (NASDAQ:BZFD)",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQXZTYW1WMGZLNE82Q19ZMUhibXdic3liUU1DWkgzOVNRc3o2SVFaUjVlYTJXV1RfZ25yRVZBOU9RSUdMRjNCRGxwNDBONnc1cmZXN3g3YVNLWDU5WkRiQ3pPOVJXX3Q0R1hnRUtZRnc2M0dhS05oZk9TR01neGlaS0laNVhwd3JEbWVobjJ5bThlUGZ4YzVxTGJTNDkzMHp5bEdfSFduaHUtYVZWM2dpUFhkM2JfbVhQejRnX2l1Wkh0Z2dNUDZ5MGpHZ1lPUFdV?oc=5",
    "summary": "",
-   "source_name": "Bitcoin News",
+   "source_name": "Seeking Alpha",
    "official": false,
-   "published": "2026-11-29"
+   "published": "2026-12-06"
   },
   {
-   "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-   "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-   "source_name": "CNBC — Economy",
+   "title": "US stocks struggle to hold gains as AI concerns return: Weekly Market Recap",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUb1JuelBNWmFHQ3luQXJuNm9vMnNXNnJLdDJjWXdFcE0wWGFMWVNCUDR0Z2lJc0JNTnBwdmdPd1FGanYyRkZmNURVQnZYWm9OTlpvcHZySmFCelBjMzZsaA?oc=5",
+   "summary": "",
+   "source_name": "Beansprout",
    "official": false,
-   "published": "2026-11-28"
+   "published": "2026-12-06"
   },
   {
-   "title": "How Fixed-Rate Annuities Can Boost Safety-Net Savings",
-   "url": "https://www.kiplinger.com/retirement/annuities/how-fixed-rate-annuities-can-boost-safety-net-savings",
-   "summary": "Income annuities and CD-like MYGAs offer guaranteed income and tax advantages that make them well worth considering for your fixed-income allocation.",
+   "title": "How the Tax Break for Older Folks Penalizes Roth Conversions",
+   "url": "https://www.kiplinger.com/taxes/tax-planning/how-the-tax-break-for-older-people-penalizes-roth-conversions",
+   "summary": "If you're planning a year-end Roth conversion, the phase-out of the new tax break could push your real tax rate above what standard tax bracket charts show.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-28"
+   "published": "2026-12-05"
   },
   {
-   "title": "In Private Markets, the IPO Is the Exit, Not the Entry",
-   "url": "https://www.kiplinger.com/investing/ipos/private-market-investing-the-ipo-is-the-exit-not-the-entry",
-   "summary": "Most of a company's growth happens long before its public debut, so buying into a hyped IPO usually means you're just helping early investors cash out.",
+   "title": "Read the Final Opportunity Zone Map Before You Invest",
+   "url": "https://www.kiplinger.com/taxes/tax-planning/read-the-final-opportunity-zone-map-before-you-invest",
+   "summary": "Treasury just certified 6,576 Opportunity Zones for 2027-2036. If a fund sponsor is still pitching you off the old map, here's how to tell which deals hold up.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-11-28"
+   "published": "2026-12-05"
   },
   {
-   "title": "GOOGL Stock Week Ahead: Levels and Scenarios for November 30 – December 4",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVQ2Wm85V3lpbzAyVkQtX2VZWnhnQzVaSlk0U1lsLVA4NjZkWmd1ZDBuVWtoakFwUmhPSVhQaDQtS2hSRTQyd0F1V3dpU0pjcmNiME0zMU5DZ0RwaEVBR01JN3pEMmNoaUt5cHQ0NzdrcDdYWXNfb2pNRlY3ZDJ2cV9RcWxWZTBPdWlmalhHdDdBdmstRGMxd1p2U0lHM0twajZPU29PQTlxeFl6Q0E?oc=5",
+   "title": "RELX Stock Week Ahead: Levels and Scenarios for December 7–11",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUTFvOXFDRjAyQjUteGd1ejlYcHNWY2V5YzhTdlAtYW8tWlBsS0M5MFJYbkl3bGl0alpqeENoZUkxUjAwSjZjMjgtT19LLUY1eW03bEEzeE40bzJBc095Y0Q3SVJsbGJyellBU084V0J0X1VfZXZsY1RDTTE3RmR6WGlWMzVOaFFPWHpqS1Zsa3djVG13TUxwYkxheGc2NWN3?oc=5",
    "summary": "",
    "source_name": "JournalArta",
    "official": false,
-   "published": "2026-11-28"
-  },
-  {
-   "title": "Lloyds Stock Week Ahead: Levels and Scenarios for November 30 – December 4",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2YzRUxUVlJyb3RhYmliV0lockF1akwyUGU5VHVJSGRRVDZTei1ZZlh4TVpBY1pGX244ZFN4UTJxT3F1MXlIaUJPNUhTSzFNM1JQYnowQTN3eVM4RG1LMDhHV1Q2TkJJU0hBQUdIRUFHVTc4bm0xY0k4cDdZY2JrX0U3MHZSUVM2R0R0Y3oxdk9ENUVWbXk4SGdoaEMzV1VkNW1FUEx3SHB3Zy1wOGlz?oc=5",
-   "summary": "",
-   "source_name": "JournalArta",
-   "official": false,
-   "published": "2026-11-28"
+   "published": "2026-12-05"
   }
  ],
  "failures": [

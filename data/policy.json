@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T23:12:09+00:00",
+ "fetched_at": "2026-12-07T23:40:49+00:00",
  "default_state": "PA",
  "states": {
   "US": "Federal",
@@ -56,6 +56,63 @@
   "WY": "Wyoming"
  },
  "items": [
+  {
+   "id": "039741de9504",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Massachusetts Proposes Financial Literacy Graduation Requirement",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "Reported: proposed",
+   "last_action": "",
+   "last_action_date": "2026-12-07",
+   "source_name": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVZBS09jMThVRmhGQW8yT3l0VWxxVmdadjlRTHotV0hvelJoemlLd215Ml9rSktxNWpVWkVhamZXNHpwWmtuYUJwY2pOMVZia2Y4SFNCeEdZS28xT09GbVpiaERFR1AyN2MtWEg3UmRtTkU0QnJoNl9MNndXbTM3eVdpZDdMN01pdFNHbzNkN1Y0R2FXRjBHRWVHXzJjLVlsUkE?oc=5",
+   "topics": [
+    "teaching"
+   ]
+  },
+  {
+   "id": "62dd330053f9",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Massachusetts Governor Proposes Medical Debt Rules",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "Reported: proposed",
+   "last_action": "",
+   "last_action_date": "2026-12-07",
+   "source_name": "Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEkyLVYzOWFZc3pJbl9peW5lYm82V2MxRHVuSl9jSUtxczhkajBldkxrRDRsbkhFYTJ1VGJVNzE2bFBKaFNQUHIwMnViZ2VsQXJReWVybzBIU2s2dTF4SlR0TlFXbWdjb3ZpRDQ0WHhaRzhpSkItck1xTFU2Vk83MmpXV1JmNVEwT21fUGZBZUI4VTB6aGZqZjFDVnlJZ2Y5dlRnZHFsSGpNT0JFcjZETy1kaFVjYzNLR0pTekhtVQ?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "391380b0c7fd",
+   "kind": "official",
+   "origin": "congress",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "Public Law 119-10",
+   "title": "Joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
+   "summary": "",
+   "status": "enacted",
+   "status_label": "Enacted · Public law",
+   "last_action": "Signed into law and published",
+   "last_action_date": "2026-12-03",
+   "source_name": "Congress (GovInfo)",
+   "url": "https://www.govinfo.gov/app/details/PLAW-119publ10",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
   {
    "id": "0d3769ca021e",
    "kind": "official",
@@ -275,7 +332,7 @@
    "title": "Premium Tax Credit",
    "summary": "This document contains proposed regulations that would amend regulations regarding an individual taxpayer's eligibility for a premium tax credit (PTC), the computation of a PTC, and an individual's tax liability due to excess advance payments of the PTC. The proposed regulations would affect taxpayers who enroll themselves or a family member in individual health insurance coverage through a Health Insurance Exchange and may be allowed a PTC for this coverage. This document also provides a… Comments due 2026-11-30.",
    "status": "in_progress",
-   "status_label": "Proposed rule · comments due 2026-11-30",
+   "status_label": "Proposed rule",
    "last_action": "Published as a proposed rule",
    "last_action_date": "2026-10-15",
    "source_name": "Treasury Department, Internal Revenue Service",
@@ -427,7 +484,7 @@
    "title": "Federal Scholarship Tax Credit",
    "summary": "This document contains proposed regulations regarding the nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations to fund qualified elementary and secondary school education scholarships. The proposed regulations would affect taxpayers who make such qualified contributions, States that elect to participate by certifying organizations as scholarship granting organizations, and the organizations that have been certified as scholarship granting… Comments due 2026-12-01.",
    "status": "in_progress",
-   "status_label": "Proposed rule · comments due 2026-12-01",
+   "status_label": "Proposed rule",
    "last_action": "Published as a proposed rule",
    "last_action_date": "2026-10-02",
    "source_name": "Treasury Department, Internal Revenue Service",
@@ -446,7 +503,7 @@
    "title": "Federal Scholarship Tax Credit",
    "summary": "This document contains temporary regulations that address the new nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations made in 2027 and later taxable years to fund qualified elementary and secondary education scholarships. The temporary regulations implement certain requirements and procedures for States that make elections to participate in this Federal tax credit and organizations that have been certified as scholarship granting organizations by… Effective 2026-12-01.",
    "status": "enacted",
-   "status_label": "Final rule · takes effect 2026-12-01",
+   "status_label": "Final rule",
    "last_action": "Published as a final rule",
    "last_action_date": "2026-10-02",
    "source_name": "Treasury Department, Internal Revenue Service",
@@ -484,7 +541,7 @@
    "title": "Rule on Impersonation of Government and Businesses",
    "summary": "The Federal Trade Commission (\"FTC\" or \"Commission\") proposes to commence a rulemaking proceeding to prevent certain unfair or deceptive acts or practices by search engine, social media, and other digital marketplace platforms that further government and business impersonation scams to defraud consumers. The Commission is soliciting written comment, data, and arguments concerning the need for such rulemaking. Comments due 2026-11-30.",
    "status": "in_progress",
-   "status_label": "Proposed rule · comments due 2026-11-30",
+   "status_label": "Proposed rule",
    "last_action": "Published as a proposed rule",
    "last_action_date": "2026-10-01",
    "source_name": "Federal Trade Commission",
@@ -1100,25 +1157,6 @@
    "last_action_date": "2026-02-12",
    "source_name": "Federal Trade Commission",
    "url": "https://www.federalregister.gov/documents/2026/02/12/2026-02866/revision-of-the-negative-option-rule-withdrawal-of-the-cars-rule-removal-of-the-non-compete-rule-to",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "391380b0c7fd",
-   "kind": "official",
-   "origin": "congress",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "Public Law 119-10",
-   "title": "Joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
-   "summary": "",
-   "status": "enacted",
-   "status_label": "Enacted · Public law",
-   "last_action": "Signed into law and published",
-   "last_action_date": "2026-02-03",
-   "source_name": "Congress (GovInfo)",
-   "url": "https://www.govinfo.gov/app/details/PLAW-119publ10",
    "topics": [
     "consumer-credit"
    ]

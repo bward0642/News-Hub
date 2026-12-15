@@ -1,8 +1,9 @@
 {
- "fetched_at": "2026-12-07T23:39:45+00:00",
+ "fetched_at": "2026-12-15T07:25:10+00:00",
  "failures": [
   "FTC Consumer Alerts: HTTPError: 404 Client Error: Not Found for url: https://consumer.ftc.gov/blog/rss",
   "FTC Consumer Protection News: HTTPError: 404 Client Error: Not Found for url: https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+  "FDIC: HTTPError: 403 Client Error: Forbidden for url: https://www.fdic.gov/rss.xml",
   "MyMoney.gov: HTTPError: 404 Client Error: Not Found for url: https://www.mymoney.gov/rss.xml"
  ]
 }

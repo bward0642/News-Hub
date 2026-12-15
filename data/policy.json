@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:40:49+00:00",
+ "fetched_at": "2026-12-15T07:26:14+00:00",
  "default_state": "PA",
  "states": {
   "US": "Federal",
@@ -56,6 +56,253 @@
   "WY": "Wyoming"
  },
  "items": [
+  {
+   "id": "3271fcec7099",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates… Effective 2027-03-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-03-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-14",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "66dc460aa01d",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Mass. bans medical debt from credit reports in 2027",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-14",
+   "source_name": "This Week in Worcester",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jellPNktsc3g4TG1UMUFydGpUSVRYR19Vd201bVVfd2p1TkZ1dkdRNF9VZHdjLTI0UnZFRjJOMDlaVTBROWpKZkcwQk11LUh1QVBoOEw3RDU2MlFFNTAzY0pZMmZUUHo2eHpRdlZWZDRFREkyd293?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "1ee9517abf1a",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Massachusetts will ban medical debt reporting to credit agencies starting in January",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-14",
+   "source_name": "The Cool Down",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXBJUFZSSmRoWmxkazQxQk1Rdi12cmhKcmdzLTVPMjZpa043eUJPbXhXdTAybUlXdzV1WjhLMDJtSkZwbXhsMEVPVUFtMDVJZHQwNjNTUFNFUFl0ZWQyTXpPTXNnMERnRzlQY3hlZFk2ZFJKNkJpUC1oaVVBMG1xWFFjWFdTQm5zUDJWWVNoa3JqbVgyZEE?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "7c9cea024eaf",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "WV",
+   "jurisdiction_name": "West Virginia",
+   "number": "",
+   "title": "Commentary: Passing the mandate was the first step. Making financial literacy work across WV is the real test",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-14",
+   "source_name": "West Virginia Watch",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGR2dDVMLUxHRHBKaTM4UFZiQjdWamQ2N0l6WDVUN2s1OVU5WTJrOF9VMDdHYlV3UDczazF0VHd0bjNkM1E4ZDNZVE1Kd3U1clZwRWdTTVZfOGxoN3Bua0x1VUxuR2dQS0VaZHJHRnJJbklvZk1SUm96UnN1M2QtUWdoT2FiMy1IMVhvN3dNeE14YUtvb1piUTB1d3ozdFNqSFNBLUFVSnpqLVdVWmtTVXVlQVM0cVVOY09QX3k4THdoblk4SVlHSlBCVmlZR2tVUk5hbQ?oc=5",
+   "topics": [
+    "teaching"
+   ]
+  },
+  {
+   "id": "7138c24be2fd",
+   "kind": "official",
+   "origin": "congress",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "H.R. 11269",
+   "title": "Quality Higher Education Act of 2026",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "Introduced",
+   "last_action": "New version published: introduced",
+   "last_action_date": "2026-12-12",
+   "source_name": "Congress (GovInfo)",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11269ih",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "a5840f3170ea",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer… Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-10",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "060fe5998e3f",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Fair Credit Reporting Act Disclosures",
+   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year. Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-10",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "d0f08de49fb0",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "CT",
+   "jurisdiction_name": "Connecticut",
+   "number": "",
+   "title": "Connecticut wiped out $637 million in medical debt. Now it's targeting future bills.",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-10",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcWdfVlc2d3Vqek5LdmNUalRmbEplN1VqY1dIVkJVc2IteFJqYVluc2RZcUptTFhWRm9OTmI3R0hkUERTMkl1MDBqMEl0RlQ3QURXU3RSS1RsSmhTbEt0SWxzSXROVE9lV3JWV1pIMHZVUlM4ai1haEV3cnBiUldINUFWZ3dFNnFhUFV3eE9lX0RSNkRzMnc?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "7eb11ee6aeb9",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "CT",
+   "jurisdiction_name": "Connecticut",
+   "number": "",
+   "title": "Governor Lamont Announces Completion of Historic Medical Debt Relief Initiative, Eliminating $637 Million for 326,000 Connecticut Residents",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-10",
+   "source_name": "CT.GOV-Connecticut's Official State Website (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOG5WZ0d3ZTdPUmVtUDJUMV9HNGMxRENWXzZCVWZxRm9XSXlUVVdFZzEzYUVGQzFJVGVvZkJ1MjZGVzFrZm5USGw0eUVrNDI4cDRRRGctTmdYbFpyN1hBU3cyUkVvS2lCRVR1QnVvTUIyeTJfNkd0NkFZdGl6OUlPZ3NPN0k4MlpUX1ZPaXAyMGxsSnRoWmpJeTI1ZDc4cTJ6OVlkYkl2eE1Od0tTTE9EQXkxeFJPNm0yYzl2eHR1bWQ2cWs3Ri1jZkRqQnJDQzlSbm5QYy1neC1LUUE?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "58c7664daaae",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Boston 25 News. . Massachusetts will bar covered health care providers from reporting medical debt to credit agencies, aiming to protect patients’ credit and reduce fears about seeking care. Residents welcome the change, but medical bills still require attention.",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "Reported: proposed",
+   "last_action": "",
+   "last_action_date": "2026-12-10",
+   "source_name": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVZCNlpJWjBYa09oRm5ObWRsMU5Kbk5nbWpsUldMbEpnbVFQNHp0c1hjTlFmU1V5ZjJTc0VOUWhkQm1HOU1ZWFAzc1dfNzRuMmVpU2pWaWs3VDRDNk1BV1hoVHAwVWxSTFZqODc5TjZLUWNydTV2NE04OC01RndpNS1UeFVKbHQ5UksxTHVzX2ZidWozbzRKVlptRjNRSVExclhPOWJDY3YzQnlLdFR3bEpTTUU?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "bc4c2835ca82",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Massachusetts Adopts New Rules to Keep Medical Debt Off Credit Reports",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-09",
+   "source_name": "NCLC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGFmZGRJRHpZS0xpVGdkMEpzd0taMzU3Z3FuTGZ3MHdEY2M3ZmdFNm83VzRqUWhLaUg5WU5kZnNFbVJpSXpPZ054N0pHbzdQeDBic3Y3TE9oWEt1WFl6b19jTWw5bVVWX3VPbXlGUk0zNEFsbWVyNm91eGJPMmdwQnBXXzROMDd0NS01RzVNbUFZQy1SS1dr?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "240dc5add1a6",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "New Mass. medical debt regulations aim to protect credit scores",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-09",
+   "source_name": "WCVB",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3JaWUx0RHpCRFFpRDQ2c3FEQkplSzg1NEJoWmpmZ0R0V3BUcGt5b0JBemdUN2hGN0lCcmNNYkVnRy0zcjE0YnNxQ0NfeGloOTI4Y3JxVkZvcGlKMU1CZlJ2U2g4NVJoQTBaNmRiT004MVE1N3ZqSHpwVDJDSjQ5VmRqM3RnS2pmVl8zLUwtR3JMeVZmbXFlSmxn?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "b4e0dceb9dad",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Federal Scholarship Tax Credit; Hearing",
+   "summary": "This document provides a notice of an additional date for the public hearing on the notice of proposed rulemaking (REG-117199-25) published in the Federal Register on Friday, October 2, 2026. The proposed regulations would provide guidance regarding the nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations to fund qualified elementary and secondary school education scholarships. Effective 2026-12-14. Comments due 2026-12-01.",
+   "status": "in_progress",
+   "status_label": "Proposed rule",
+   "last_action": "Published as a proposed rule",
+   "last_action_date": "2026-12-08",
+   "source_name": "Treasury Department, Internal Revenue Service",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24839/federal-scholarship-tax-credit-hearing",
+   "topics": [
+    "fafsa"
+   ]
+  },
   {
    "id": "039741de9504",
    "kind": "news",
@@ -1291,25 +1538,6 @@
    "last_action_date": "2025-12-15",
    "source_name": "Consumer Financial Protection Bureau",
    "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22772/fair-credit-reporting-act-disclosures",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "4caa2b79f610",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Petition for Rulemaking of Consumer Federation of America and the American Economic Liberties Project",
-   "summary": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Consumer Federation of America and the American Economic Liberties Project and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition. Comments due 2026-01-02.",
-   "status": "in_progress",
-   "status_label": "Proposed rule",
-   "last_action": "Published as a proposed rule",
-   "last_action_date": "2025-12-03",
-   "source_name": "Federal Trade Commission",
-   "url": "https://www.federalregister.gov/documents/2025/12/03/2025-21887/petition-for-rulemaking-of-consumer-federation-of-america-and-the-american-economic-liberties",
    "topics": [
     "consumer-credit"
    ]

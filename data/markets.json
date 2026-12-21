@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T07:25:12+00:00",
+ "fetched_at": "2026-12-21T19:42:21+00:00",
  "indicators": [
   {
    "id": "SP500",
@@ -1065,23 +1065,39 @@
  "brief": [],
  "releases": [
   {
-   "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-   "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-   "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the District of Columbia in 2025, with the…",
+   "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "summary": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up…",
    "source_name": "Bureau of Economic Analysis",
    "official": true,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "U.S. International Trade in Goods and Services, October 2026",
-   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in…",
-   "source_name": "Bureau of Economic Analysis",
-   "official": true,
-   "published": "2026-12-08"
+   "published": "2026-12-18"
   }
  ],
  "fed": [
+  {
+   "title": "Bowman, Opening Remarks",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "summary": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+   "source_name": "Federal Reserve — Speeches",
+   "official": true,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "summary": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+   "source_name": "Federal Reserve — Speeches",
+   "official": true,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "Bowman, Introductory Remarks",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+   "source_name": "Federal Reserve — Speeches",
+   "official": true,
+   "published": "2026-12-15"
+  },
   {
    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -1101,100 +1117,100 @@
  ],
  "commentary": [
   {
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "source_name": "CNBC — Economy",
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "source_name": "CNBC — Investing",
    "official": false,
-   "published": "2026-12-15"
+   "published": "2026-12-21"
   },
   {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "source_name": "CNBC — Economy",
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+   "source_name": "CNBC — Investing",
    "official": false,
-   "published": "2026-12-14"
+   "published": "2026-12-21"
   },
   {
-   "title": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
-   "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today",
-   "summary": "Financial stocks dragged on the broader market today, while Anthropic outperformed tech stocks thanks to several new Buy ratings.",
+   "title": "Essential Steps for Your Year-End Retirement Review",
+   "url": "https://www.kiplinger.com/retirement/retirement-planning/is-your-retirement-plan-in-good-shape",
+   "summary": "A year-end retirement review can uncover outdated beneficiary forms and reveal whether you could handle a market downturn or a change in spending next year.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-12-14"
+   "published": "2026-12-21"
   },
   {
-   "title": "4 Smart Investing Moves to Make in 2027",
-   "url": "https://www.kiplinger.com/investing/smart-investing-moves-to-make-in-2027",
-   "summary": "We don't know what will happen in 2027, but being selective with your portfolio picks and boosting your retirement savings can set you up for financial success.",
+   "title": "AI Investing: Why Power and Infrastructure Matter Most",
+   "url": "https://www.kiplinger.com/investing/ai-investing-power-infrastructure",
+   "summary": "The key question for investors now isn't who will build the most advanced AI models, but who can secure the power needed to bring them to life.",
    "source_name": "Kiplinger — Investing",
    "official": false,
-   "published": "2026-12-14"
+   "published": "2026-12-21"
   },
   {
-   "title": "5 Year-End Tax Strategies for High-Income Earners",
-   "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-strategies-for-high-earners",
-   "summary": "Higher income, a bonus, appreciated stock or a growing portfolio means tax planning opportunities — and there's still time to make the most of them for 2026.",
-   "source_name": "Kiplinger — Investing",
-   "official": false,
-   "published": "2026-12-14"
-  },
-  {
-   "title": "3 Ways to Withstand Inflation and Market Volatility in 2027",
-   "url": "https://www.kiplinger.com/personal-finance/money-moves-to-withstand-inflation-and-volatility",
-   "summary": "As we head into the new year amid market volatility and inflation, now's the time to reevaluate your financial position and prepare to withstand the pressure.",
-   "source_name": "Kiplinger — Investing",
-   "official": false,
-   "published": "2026-12-14"
-  },
-  {
-   "title": "Guaranteed Annuities Can Be a Haven in a Volatile AI Market",
-   "url": "https://www.kiplinger.com/retirement/annuities/during-volatility-guaranteed-annuities-offer-safety",
-   "summary": "CD-like multi-year guaranteed annuities and indexed annuities can pay well and reduce your risk.",
-   "source_name": "Kiplinger — Investing",
-   "official": false,
-   "published": "2026-12-13"
-  },
-  {
-   "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazVUdDlmOXBjcWs1Y0FXcTBRTFdLNTEzRWNsNXc3NlhqdmozREZsT2hZYkJxbTMzQ1d5VkRCWXZpU29VZ1NubUpVdkxSUEtQQUVTTXpNZlFQU2djSDZDeDV0ZUZYbFpNUGxmeWNBc0NxRlJlVWItbUJVWlQ1YkhKcVVyRi1kY0pkS2llaHU3OG9Ka3QzcTIw?oc=5",
+   "title": "The AI Agent Lockout: What It Means For Your Money",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXR2aXJrZzJKSmNnMnZ0QWJ5akhJdjB1amNhVVhMVmJwcGFWODF1QXVfUzdvd0NUVmotNUI4TTZmZDJpUmdSQXZCN2dNcmlfQTMwZ3Y5NkMwcm53cGg3c3ZmWjdDREdoQ2FsTUk2S0MyekRpaWVMSzNkVjFYS0xHeWI0Y2JhSm14dHdyWHREcWViZ2JRaXpDeVJ3S01zS2RaUERGNg?oc=5",
    "summary": "",
-   "source_name": "Yahoo Finance",
+   "source_name": "Forbes",
    "official": false,
-   "published": "2026-12-12"
+   "published": "2026-12-21"
   },
   {
-   "title": "Week In Review (Dec. 11, 2026): Up 32% YTD With 13 Trading Days To Go (NASDAQ:RENT)",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNHg4aUlIRTJ3OXJMR01pTjFQQVZwb3lkbE5YaGZpUUlxeTJjNzJoWmMtNWNLRFFKeG9CNlZzVk9hSWFSeXQ0SmlFRzZZQjQ3YXk3Q211UUZNVjVoUElpSlIyM09Hd21JNXV1NXlLeldlVGdOZ1dRd3AxVTRraXJXa0ZtQ3ZxSmNTNVVsak9iSlljN21HUGwzUUV3VXA3cEQ2N1ViZ1RIMXJqeXBaUWJYSVYtb1hUc1d5X19YODRHaWFCNkJMMndQZWFLRXJNZw?oc=5",
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+   "source_name": "CNBC — Investing",
+   "official": false,
+   "published": "2026-12-20"
+  },
+  {
+   "title": "Where to Invest in 2027: Is the S&P 500 a Safe(ish) Bet?",
+   "url": "https://www.kiplinger.com/investing/s-and-p-index-fund-strategy-from-an-investing-pro",
+   "summary": "Investors looking for their next move should consider the gains that could still be made from an S&P 500 index fund alongside wider access to private markets.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-20"
+  },
+  {
+   "title": "5 Essential Year-End Wealth Planning Moves for Investors",
+   "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times",
+   "summary": "Rather than trying to predict future tax policy, affluent investors can focus on these five planning opportunities before December 31.",
+   "source_name": "Kiplinger — Investing",
+   "official": false,
+   "published": "2026-12-20"
+  },
+  {
+   "title": "Top Large Cap Stocks To Research - December 19th",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTC1tRllPcFQ2TDNRb0t5STFpb29FNEVNMU9oejZ3YnRyWUppalBNb0RKWGk5TldjTzQtQjdEZURmUk5oQ0Nxd0FKaVJOYmpsRVM0UnRJLW1vVld6dF9yUjhPRnRLWHdFN01yS1oxZFRpTUtLem04QmR2T2ZJZ0sxZzBQN3ZRekdJX195R0lJU1ZmV1IwRWVBdWd6SjhOLXJFcndzUWVMQlU?oc=5",
    "summary": "",
-   "source_name": "Seeking Alpha",
+   "source_name": "MarketBeat",
    "official": false,
-   "published": "2026-12-12"
+   "published": "2026-12-19"
   },
   {
-   "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaks1UnA4QS12SUh1SDhUdDBpV1YyWGZhOTNnNWFFcmk3MVRwdTBKM1VGdXlCaFVYMVh1dTg2VFk0SFJkZmhfUGpWcE1YM3ZySXl0Zmxma0hOeENrWXdDcVdVR25SY0hHNV9TS2RXNlAxM0ZfaDQyMkpvT1NKT05DWmpURGVwcTRFM0JfbHQtTkllbmRoOEMxLUZBRnBERlFsVEVv?oc=5",
+   "title": "Top Virtual Reality Stocks To Consider - December 19th",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzZRRkxra1BvcUwwQ0V4a3FkZ0JadEtXV01mTEJRLWIyMFpZeHcyc3NLNXVrdEFQSnY4UnozaGNFdkx5VG90S2VRMjkxM0ZfWkxFZE9TbzBrTmlsblNWOVMxRG0xekwtMHpmNlpMYjRqbU15c2NxX2FFRzJORzVVN2xiRUk3MmwzVWxwOFI0SmxfVDJEQjhjVmJETktwV3Q4d2dZdm9nX01EbS1mejhOcg?oc=5",
    "summary": "",
-   "source_name": "Seeking Alpha",
+   "source_name": "MarketBeat",
    "official": false,
-   "published": "2026-12-12"
+   "published": "2026-12-19"
   },
   {
-   "title": "Weekly Market Recap (December 12) – Gold Holds $3,700 Threshold",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHp6bk13WmpVb2x0TWZ0TzlBNVlrMGM1a3hZTlpvZDV6bVJXN0RUYzBhZVJ5U0t1Qmg3dmNKbVhiRU02bHdVVU1lQU9XcjIxdVVYeEc0cU83NVVld0lETHAtRnNTekRiaG9veWdBNmNFazdvTGd6ekxNb3ljUGpWYXI2U0hzb2lWdUNUM2VvVVZoSDJ5?oc=5",
+   "title": "Telecom Stocks To Follow Today - December 19th",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV052Qld3bDlTOGl6N2VFUlg5NW1XZ2Zma2dnWjZ6LTRJbVk4dTIwbi1EY254QjVhdUJIc3hWeDlMa0dTQW4wclNGbVAxTVIwa29EeFNWZXV2NW9Bd0NyelNuSUlWdE4taHJmRGJRWUVIS2JXMmJwQUh4OUkyNXEyc1I1d1pmc1E4Ymk5ZjhvUkh4WDExdUZod1ltOUI5SEFqQm9wc2F3?oc=5",
    "summary": "",
-   "source_name": "NAI500",
+   "source_name": "MarketBeat",
    "official": false,
-   "published": "2026-12-12"
+   "published": "2026-12-19"
   },
   {
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "source_name": "CNBC — Economy",
+   "title": "Solar Stocks To Add to Your Watchlist - December 19th",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0lNbk02djh5clZHakhXa0JqRENTRFRMWlpXejFCU3M2Q1lXU0VrQk9oaXR3OXlrbG5lVHNvM0N1bkFSaGFKcXpMbUlTNzRJMi1zN25PMjJXRUdoTERFTEMzUmxyWEpRel8wS2s4R3NiaHRnbUVpQW84UG94M1dUWHR1RHBxZXMtTUxTb2gwaXp0U2EzQXBBWmdud0NGSGV3SUdjUWVhejJNYUJBSmxz?oc=5",
+   "summary": "",
+   "source_name": "MarketBeat",
    "official": false,
-   "published": "2026-12-11"
+   "published": "2026-12-19"
   }
  ],
  "failures": [

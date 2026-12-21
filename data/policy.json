@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T07:26:14+00:00",
+ "fetched_at": "2026-12-21T19:43:23+00:00",
  "default_state": "PA",
  "states": {
   "US": "Federal",
@@ -57,22 +57,41 @@
  },
  "items": [
   {
-   "id": "3271fcec7099",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
+   "id": "5120393c464f",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "RI",
+   "jurisdiction_name": "Rhode Island",
    "number": "",
-   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
-   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates… Effective 2027-03-01.",
-   "status": "enacted",
-   "status_label": "Final rule · takes effect 2027-03-01",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2026-12-14",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+   "title": "Rhode Island Enacts Ban On Reporting Medical Debt To Credit Bureaus",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-17",
+   "source_name": "Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUZMUTBPMTA1WW9JSU5ua1ZqVmpEanFGT1F4RXdUbWl3UjJWVV9TSVpmZ3ZTTzItVGxGVWRNTThpQUs0Nm1iTUNWRHc1ME80a2ZZeUxSVHp3Rmd4TUVEY3YyblVtMnFWTVJab3ZDOWpLLURrUUJZSUozRDJoZDlzT0JhMjFkWHFqVmlYb0Jldm5XSDZLNU4tN2FJcUhLSDRDTkhzUEJjeGdsVTRZeVBoUXk5YnU4dlZXLVRGWlFmVkl3WDBaYTV5dDc4amJxZkJOaWVfSTNR?oc=5",
    "topics": [
     "consumer-credit"
+   ]
+  },
+  {
+   "id": "21cce47999d0",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "PA",
+   "jurisdiction_name": "Pennsylvania",
+   "number": "",
+   "title": "LCTI students get financial reality check as Pennsylvania makes financial literacy a graduation requirement",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-15",
+   "source_name": "WFMZ.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQY2VGNkhQWG1lanRMMmFoMjctUzFOY3FlWFBUUWZTUWtqUUlzZUJ1VmQwSlBsREdXU01sN2p4cGdTU2l3VGFZMXNIYktqZ2FZcVFuQUtuSFJVX3Z2S3llVWFNdlF4T1VYQUs1STVuOWQ2ZFlIbmk5RWFRbklPU09YSkRNcmpqdWZNajRQMm8tQWN2Z2VhUy1Oc2ViMzNDbWxxbTM4MEJFWWlOSXp6bDVRNXdJZFVTdU9SdWhKNndicnZ5TzZVeDA2OWtyZEdrdHRqNzNrMG8tcEo0LVJOWFR3UjhPMm4wS0k0V2Q2LW52Z2EwVVNSM25ES2dRMFBZVENvaDFQZ1FSY0w2akduQndjbjRDbDFsc09ZZHl6VDdvOXBIdzdzZG9rb1diNF9UazlfbWl1ZU1RQVVtWHBxSXlSRElZYXlJaVhfWXhicl9xRWY2VjFTN19sZGdn?oc=5",
+   "topics": [
+    "teaching"
    ]
   },
   {
@@ -133,6 +152,44 @@
    ]
   },
   {
+   "id": "3271fcec7099",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates… Effective 2027-03-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-03-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-14",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "d6b5eb293909",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "MA",
+   "jurisdiction_name": "Massachusetts",
+   "number": "",
+   "title": "Massachusetts Bans Medical Debt From Credit Reports, Shielding Patients Starting 2027",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-14",
+   "source_name": "Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1FKV25PNWkzMDVEdEdjVkRWaFdWeWw4Sm1vaGpGUWhSZzNPM1ljSVpTQzRZTGdoLVFrSkJ0UF9oR0RJQzIySGQ2aTRBTzZqbWNCdjZRanF6RmNhRy1MdDlNTEVNVktRT3JmblhpOHU1VU9UM3hkZzZVNTRjVkdNdF9HWENMSUZVcFM4NmlsWUFCa09pMHZFeC1UQ2M0N3V2QnpiWG91SXRrM185d09PVzFZcHQ?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
    "id": "7138c24be2fd",
    "kind": "official",
    "origin": "congress",
@@ -147,44 +204,6 @@
    "last_action_date": "2026-12-12",
    "source_name": "Congress (GovInfo)",
    "url": "https://www.govinfo.gov/app/details/BILLS-119hr11269ih",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "a5840f3170ea",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer… Effective 2027-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule · takes effect 2027-01-01",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2026-12-10",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "060fe5998e3f",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Fair Credit Reporting Act Disclosures",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year. Effective 2027-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule · takes effect 2027-01-01",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2026-12-10",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
    "topics": [
     "consumer-credit"
    ]
@@ -242,6 +261,44 @@
    "last_action_date": "2026-12-10",
    "source_name": "Facebook",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVZCNlpJWjBYa09oRm5ObWRsMU5Kbk5nbWpsUldMbEpnbVFQNHp0c1hjTlFmU1V5ZjJTc0VOUWhkQm1HOU1ZWFAzc1dfNzRuMmVpU2pWaWs3VDRDNk1BV1hoVHAwVWxSTFZqODc5TjZLUWNydTV2NE04OC01RndpNS1UeFVKbHQ5UksxTHVzX2ZidWozbzRKVlptRjNRSVExclhPOWJDY3YzQnlLdFR3bEpTTUU?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "a5840f3170ea",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer… Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-10",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "060fe5998e3f",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Fair Credit Reporting Act Disclosures",
+   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year. Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-10",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
    "topics": [
     "consumer-credit"
    ]

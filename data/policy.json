@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T19:43:23+00:00",
+ "fetched_at": "2026-12-28T20:40:41+00:00",
  "default_state": "PA",
  "states": {
   "US": "Federal",
@@ -56,6 +56,82 @@
   "WY": "Wyoming"
  },
  "items": [
+  {
+   "id": "c9cf9412d446",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "IL",
+   "jurisdiction_name": "Illinois",
+   "number": "",
+   "title": "New rules to limit federal student loans for Illinois undergrads",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-28",
+   "source_name": "Jacksonville Journal-Courier",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjgyQmhnMGNPQUhfeHJwcG1odkpXOUlJVGhRR1dhVzkxOXhuM2ViNXJDOVJtU0M4aUUzVWpzYWVZZ0V6NWpsM1hBNFlGNVFFMzhGSEpKMWZPamE2a1ZYSDhmaXpSdVZmWkV1RFBvV0NqSWd2RlM3R2dNb2FrRVl1bHNwMkE2TlBZUkM1WG0zRWcwSGJFWkU3Y1E2LXRocnlvUEwwMnhNSlVRRHpaTHc?oc=5",
+   "topics": [
+    "student-loans"
+   ]
+  },
+  {
+   "id": "1a8de8e99cb3",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "NV",
+   "jurisdiction_name": "Nevada",
+   "number": "",
+   "title": "Nevada undergrads face new rules limiting federal student loans",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-28",
+   "source_name": "Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamNtYkgxVFhfS0VKZVdaaUFiTGl2dzRvMko0cThTbUl6WmJrMG1QSkgzNjlqMFEwSXVhY1cwdkIwdDcxYUpBTi1NYW12QXp1djB2Y0ZNS25DeEROdF9hUlBib2h5SUN0OHhuOWpJYXlzTXFMRGpvUldPMkIzQmt6djdKQmNOTGRRMDJiZnEzNjdUa2JzajgxR1lNOGIxdmZwcGhuTHJDTHRpUlpONGc?oc=5",
+   "topics": [
+    "student-loans"
+   ]
+  },
+  {
+   "id": "80b5a7704d5c",
+   "kind": "news",
+   "origin": "news",
+   "jurisdiction": "UT",
+   "jurisdiction_name": "Utah",
+   "number": "",
+   "title": "Utah undergrads navigate new rules limiting federal student loans",
+   "summary": "",
+   "status": "in_progress",
+   "status_label": "In the news",
+   "last_action": "",
+   "last_action_date": "2026-12-24",
+   "source_name": "Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWNRNkYwZjQwSGJ1UHIxWm1rbW1GWlFSM19xVUJPZldmZU44MEF3ZDNGLWxvYVp3VzBRRnktZ1NrM2dqTnhzMUhfbXJGc0FYVHMyemhMdExpWDlSQkpjb205VGdQSlhVbWtTdTd0X1lnUV96YjZ2VHBjQkM2Y2sxMXVtNzR4eEd6VGVuS2czSUpBc0Y3VUJDRENVZTlwYVI3SEhGemQxNTVqZEFFaTl0LQ?oc=5",
+   "topics": [
+    "student-loans"
+   ]
+  },
+  {
+   "id": "45fb79c23700",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+   "summary": "The Consumer Financial Protection Bureau (Bureau) is amending the official commentary to its Regulation Z in order to make annual adjustments to the asset-size thresholds exempting certain creditors from the requirement to establish an escrow account for a higher-priced mortgage loan (HPML). The exemption threshold for creditors and their affiliates that regularly extended covered transactions secured by first liens is adjusted to $2.882 billion and the exemption threshold for certain insured… Effective 2027-01-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-01-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-22",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
   {
    "id": "5120393c464f",
    "kind": "news",
@@ -152,25 +228,6 @@
    ]
   },
   {
-   "id": "3271fcec7099",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
-   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates… Effective 2027-03-01.",
-   "status": "enacted",
-   "status_label": "Final rule · takes effect 2027-03-01",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2026-12-14",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
    "id": "d6b5eb293909",
    "kind": "news",
    "origin": "news",
@@ -185,6 +242,25 @@
    "last_action_date": "2026-12-14",
    "source_name": "Hoodline",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1FKV25PNWkzMDVEdEdjVkRWaFdWeWw4Sm1vaGpGUWhSZzNPM1ljSVpTQzRZTGdoLVFrSkJ0UF9oR0RJQzIySGQ2aTRBTzZqbWNCdjZRanF6RmNhRy1MdDlNTEVNVktRT3JmblhpOHU1VU9UM3hkZzZVNTRjVkdNdF9HWENMSUZVcFM4NmlsWUFCa09pMHZFeC1UQ2M0N3V2QnpiWG91SXRrM185d09PVzFZcHQ?oc=5",
+   "topics": [
+    "consumer-credit"
+   ]
+  },
+  {
+   "id": "3271fcec7099",
+   "kind": "official",
+   "origin": "federal_register",
+   "jurisdiction": "US",
+   "jurisdiction_name": "Federal",
+   "number": "",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates… Effective 2027-03-01.",
+   "status": "enacted",
+   "status_label": "Final rule · takes effect 2027-03-01",
+   "last_action": "Published as a final rule",
+   "last_action_date": "2026-12-14",
+   "source_name": "Consumer Financial Protection Bureau",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
    "topics": [
     "consumer-credit"
    ]
@@ -1519,82 +1595,6 @@
    "last_action_date": "2025-12-23",
    "source_name": "Treasury Department, Fiscal Service",
    "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23704/debt-collection-authorities-under-the-debt-collection-improvement-act-of-1996",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "18c8b18cdfc2",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Truth in Lending (Regulation Z)",
-   "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA by requiring that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers… Effective 2026-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2025-12-15",
-   "source_name": "Federal Reserve System, Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22814/truth-in-lending-regulation-z",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "2946da4a3545",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Consumer Leasing (Regulation M)",
-   "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA by requiring that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the… Effective 2026-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2025-12-15",
-   "source_name": "Federal Reserve System, Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22813/consumer-leasing-regulation-m",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "a628097d3b7a",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer… Effective 2026-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2025-12-15",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22773/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
-   "topics": [
-    "consumer-credit"
-   ]
-  },
-  {
-   "id": "3b174f8c933a",
-   "kind": "official",
-   "origin": "federal_register",
-   "jurisdiction": "US",
-   "jurisdiction_name": "Federal",
-   "number": "",
-   "title": "Fair Credit Reporting Act Disclosures",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2026 calendar year. Effective 2026-01-01.",
-   "status": "enacted",
-   "status_label": "Final rule",
-   "last_action": "Published as a final rule",
-   "last_action_date": "2025-12-15",
-   "source_name": "Consumer Financial Protection Bureau",
-   "url": "https://www.federalregister.gov/documents/2025/12/15/2025-22772/fair-credit-reporting-act-disclosures",
    "topics": [
     "consumer-credit"
    ]
